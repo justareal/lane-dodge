@@ -39,13 +39,13 @@ function Car:update(deltaTime)
   self.xvalue = self.xvalue + (targetX - self.xvalue) * slideAmount
 end
 
-
+-- kijken of de auto echt iets raakt, othercar word gegeven via een andere script die wil weten of de auto geraakt is of niet
 function Car:collidesWith(otherCar)
   local horizontalGap = math.abs(self.xvalue - otherCar.xvalue)
   local verticalGap = math.abs(self.yvalue - otherCar.yvalue)
   return horizontalGap < Car.WIDTH - 6 and verticalGap < Car.HEIGHT - 10
 end
--- de auto zetten op het scherm via love
+-- de auto zetten op het scherm via love nog nie klaar
 function Car:draw()
 
 end
